@@ -22,6 +22,8 @@ function ProductBox({ product }: ProductBoxProps) {
         className="product-box__image"
         src={product.image}
         alt={product.name}
+        loading="lazy"
+        decoding="async"
       />
       <div className="product-box__info">
         <h3 className="product-box__title">{product.name}</h3>
